@@ -1,0 +1,25 @@
+title: Illicit OAuth Application Consent Grant
+id: 0c8b9e2a-1f3d-4e7a-9b6c-2d4f6a8c1e30
+status: experimental
+description: >
+    Detects a user granting consent to an OAuth application in Entra ID.
+    Attacker-registered applications request consent to harvest tokens and
+    mailbox access, a technique known as illicit consent grant or consent phishing.
+references:
+    - https://attack.mitre.org/techniques/T1528/
+author: Nigel Thompson
+date: 2026-06-17
+tags:
+    - attack.credential_access
+    - attack.t1528
+logsource:
+    product: azure
+    service: auditlogs
+detection:
+    selection:
+        operationName: 'Consent to application'
+    condition: selection
+falsepositives:
+    - Legitimate application onboarding performed by administrators
+    - Expected first-party application consent
+level: medium
