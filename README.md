@@ -3,6 +3,7 @@
 A working repository of portable, version-controlled detection content and the reasoning behind it. This is a public lab notebook: detections, methodology, and lab writeups built and validated in non-production environments.
 
 Maintained by Nigel Thompson. Focus: purple-team detection engineering across cloud, identity, endpoint, and email, using a detection-as-code workflow.
+Currently building detections while working through the TCM Detection Engineering course.
 
 ## Philosophy
 
